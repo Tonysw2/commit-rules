@@ -1,0 +1,5 @@
+{
+  "name": "commit-rules",
+  "version": "0.1.0",
+  "description": "/commit: commits your changes following the rules in a markdown file"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "commit-rules",
+  "owner": { "name": "Tonysw2" },
+  "plugins": [{ "name": "commit-rules", "source": "./" }]
+}
